@@ -1,0 +1,10 @@
+Tahap 1: Dasar
+
+1. JSX: tulis tampilan seperti HTML di dalam JavaScript.
+2. Component: potongan UI berupa function yang mengembalikan JSX.
+3. Props: data yang dikirim dari komponen induk ke anak (satu arah, ke bawah).
+4. State (useState): data milik komponen yang kalau berubah memicu render ulang.
+5. Event handling: merespons klik, ketik, submit (onClick, onChange).
+6. Conditional rendering: menampilkan UI berbeda sesuai kondisi (? :, &&).
+7. List & key: menampilkan array dengan map, tiap item butuh key unik.
+8. Controlled input: nilai form dikendalikan oleh state.
