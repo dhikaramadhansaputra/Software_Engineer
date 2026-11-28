@@ -1,0 +1,16 @@
+{
+  "name": "test-npm-ajaaa",
+  "version": "1.0.0",
+  "description": "ini cuma ngetest",
+  "main": "test.js",
+  "scripts": {
+    "start": "node test.js",
+    "dev": "nodemon test.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "date-fns": "^4.4.0",
+    "uuid": "^14.0.3"
+  }
+}
