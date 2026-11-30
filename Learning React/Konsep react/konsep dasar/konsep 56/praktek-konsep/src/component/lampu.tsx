@@ -1,4 +1,4 @@
-import {useState} from "react";
+import { useState } from "react";
 
 type LampuProps = {
     nama: string,
@@ -6,18 +6,12 @@ type LampuProps = {
 }
 
 function Lampu({ nama, kecerahan }: LampuProps) {
-    
+
     const [status, setStatus] = useState<boolean>(false);
     const [kecerahanLampu, setKecerahanLampu] = useState<number>(kecerahan);
 
     const saklar = () => {
         setStatus(!status);
-        if (status === false) {
-            setKecerahanLampu(kecerahan);
-        }
-        else {
-            setKecerahanLampu(0);
-        }
     };
 
     const tambahKecerahan = () => {
@@ -37,10 +31,13 @@ function Lampu({ nama, kecerahan }: LampuProps) {
             <h1>Nama Lampu: {nama}</h1>
             <p>Status Nyala: {status ? 'Nyala' : 'Mati'}</p>
             <p>Kecerahan: {kecerahanLampu}</p>
-            
+
+            {status && kecerahanLampu === 100 && <p>Kecerahan sudah maksimal</p>}
+            {status && kecerahanLampu === 0 && <p>Kecerahan sudah minimal</p>}
+
             <button onClick={() => saklar()}>Saklar</button>
-            <button onClick={() => tambahKecerahan()}>Tambah Kecerahan</button>
-            <button onClick={() => kurangiKecerahan()}>Kurangi Kecerahan</button>
+            <button onClick={() => tambahKecerahan()} disabled={!status || kecerahanLampu >= 100}>Tambah kecerahan</button>
+            <button onClick={() => kurangiKecerahan()} disabled={!status || kecerahanLampu <= 0}>Kurangi Kecerahan</button>
         </div>
     )
 }
