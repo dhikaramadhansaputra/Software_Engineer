@@ -1,12 +1,12 @@
 
 
-type PetunjukProops = {
+type PetunjukProps = {
     tebakan : number
     rahasia : number
     percobaan : number
 }
 
-function petunjuk({tebakan, rahasia, percobaan} : PetunjukProops) {
+function Petunjuk ({tebakan, rahasia, percobaan} : PetunjukProps) {
 
     if (tebakan > rahasia) {
         return (
@@ -16,19 +16,11 @@ function petunjuk({tebakan, rahasia, percobaan} : PetunjukProops) {
         return (
             <p>Tebakan Anda terlalu kecil.</p>
         )
-    } else if (tebakan === rahasia) {
+    } else{
         return (
-            <p>Selamat Tebakan Anda Benar.</p>
+            <p>Selamat Tebakan Anda Benar, butuh {percobaan} kali percobaan.</p>
         )
     }
-
-
-
-    return (
-        <>
-
-
-
-        </>
-    )
 }
+
+export default Petunjuk
