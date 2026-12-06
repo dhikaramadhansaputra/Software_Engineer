@@ -1,5 +1,5 @@
 
-import './App.css'
+
 import Kartu from './component/Kartu.tsx'
 
 function App() {
