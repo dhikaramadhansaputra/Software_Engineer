@@ -1,0 +1,5 @@
+- Konsep 11: lifting state up (sekarang). Cara komponen saling berbagi data.
+- Konsep 9: useEffect. Menjalankan kode di luar render.
+- Fetch data dari API. Memakai useEffect untuk data nyata.
+- Konsep 10 dan 12: useRef dan custom hook.
+- Konsep 13 dan 14: Context dan useReducer, nanti setelah yang lain nyaman.
