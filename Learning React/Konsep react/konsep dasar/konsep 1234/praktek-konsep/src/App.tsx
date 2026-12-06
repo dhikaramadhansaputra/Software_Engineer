@@ -1,4 +1,4 @@
-import './App.css'
+
 import Greeting from './component/greeting.tsx'
 import Kartu from './component/kartu.tsx'
 import {useState} from 'react'
