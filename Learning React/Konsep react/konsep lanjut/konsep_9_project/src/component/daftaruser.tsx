@@ -11,16 +11,24 @@ function DaftarUser() {
     const [error, setError] = useState<string | null>(null);
 
     useEffect(() => {
-        fetch("https://jsonplaceholder.typicode.com/user")
-            .then((response) => {
+        async function Ambil() {
+            try {
+                const response = await fetch("https://jsonplaceholder.typicode.com/userzz")
+
                 if (!response.ok) {
-                    throw new Error("Gagal mengambil data dari server");
+                    throw new Error("Server menjawab error")
+                } else {
+                    const data: User[] = await response.json()
+                    setUsers(data)
                 }
-                return response.json();
-            })
-            .then((data) => setUsers(data))
-            .catch(() => setError("Gagal memuat data"))
-            .finally(() => setLoading(false));
+            } catch {
+                setError("gagal ambil data")
+            } finally {
+                setLoading(false)
+            }
+        }
+
+        Ambil()
     }, []);
 
     if (loading) {
