@@ -1,5 +1,3 @@
-import { useState } from "react";
-
 type searchProps = {
     kata: string
     onubah: (teks: string) => void
