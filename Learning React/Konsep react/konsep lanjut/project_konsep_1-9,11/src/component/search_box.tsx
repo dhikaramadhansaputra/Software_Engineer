@@ -1,18 +1,19 @@
 import { useState } from "react";
 
-type search = {
+type searchProps = {
     kata: string
+    onubah: (teks: string) => void
 }
 
-
-function SearchBox() {
-    
-
-
+function SearchBox({ kata, onubah }: searchProps) {
 
     return (
         <>
-            <input type="text" />
+            <input
+                type="text"
+                value={kata}
+                onChange={(x) => onubah(x.target.value)}
+            />
         </>
     )
 }
