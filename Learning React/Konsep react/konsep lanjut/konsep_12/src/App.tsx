@@ -1,5 +1,6 @@
 import User from './component/user.tsx'
 import Post from './component/post.tsx'
+import Todo from './component/todo.tsx'
 
 function App() {
 
@@ -7,11 +8,12 @@ function App() {
     <>
     {/* Static, hanya user 1 */}
     {/* DONE - Nama, username. email */}
-    {/* PROSES - judul post, dari daftar post */}
-    {/* PROSES - daftar to do (judul + selesai/blm) */}
+    {/* DONE - judul post, dari daftar post */}
+    {/* DONE - daftar to do (judul + selesai/blm) */}
 
     <User />
     <Post />
+    <Todo />
 
     </>
   )
