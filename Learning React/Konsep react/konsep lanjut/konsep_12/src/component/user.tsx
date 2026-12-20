@@ -10,16 +10,11 @@ function User() {
 
     const { data, loading, error } = useFetch <user> ("https://jsonplaceholder.typicode.com/users/1")
 
-
     if (loading) {
         return (<h3>Loading...</h3>)
-    }
-
-    if (error) {
+    } if (error) {
         return (<h3>{error}</h3>)
-    }
-
-    if (!data) {
+    } if (!data) {
         return null
     }
 

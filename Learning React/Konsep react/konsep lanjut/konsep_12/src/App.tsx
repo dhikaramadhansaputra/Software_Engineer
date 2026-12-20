@@ -1,4 +1,5 @@
 import User from './component/user.tsx'
+import Post from './component/post.tsx'
 
 function App() {
 
@@ -10,6 +11,8 @@ function App() {
     {/* PROSES - daftar to do (judul + selesai/blm) */}
 
     <User />
+    <Post />
+
     </>
   )
 }
