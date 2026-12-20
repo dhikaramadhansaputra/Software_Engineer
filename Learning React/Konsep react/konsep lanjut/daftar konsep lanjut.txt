@@ -1,6 +1,6 @@
 (DONE) - Konsep 11: lifting state up. Cara komponen saling berbagi data.
 (DONE) - Konsep 9: useEffect. Menjalankan kode di luar render.
 (DONE) - Fetch data dari API. Memakai useEffect untuk data nyata.
-- Project konsep 1-9 = pencarian user
-- Konsep 10 dan 12: useRef dan custom hook.
+(DONE) - Project konsep 1-9 = pencarian user
+(Proses Custom hook) - Konsep 10 dan 12: useRef dan custom hook.
 - Konsep 13 dan 14: Context dan useReducer, nanti setelah yang lain nyaman.

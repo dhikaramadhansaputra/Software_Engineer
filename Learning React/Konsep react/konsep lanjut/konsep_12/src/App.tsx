@@ -1,0 +1,17 @@
+import User from './component/user.tsx'
+
+function App() {
+
+  return (
+    <>
+    {/* Static, hanya user 1 */}
+    {/* DONE - Nama, username. email */}
+    {/* PROSES - judul post, dari daftar post */}
+    {/* PROSES - daftar to do (judul + selesai/blm) */}
+
+    <User />
+    </>
+  )
+}
+
+export default App
